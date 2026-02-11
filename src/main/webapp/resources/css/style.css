@@ -1,0 +1,16 @@
+.font-serif {
+	font-family: 'Playfair+Display', serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+
+
+to {
+	transform: translateX(0);
+}
+
+.animate-slide-in {
+	animation: slideIn 0.3s ease-out forwards;
+}
