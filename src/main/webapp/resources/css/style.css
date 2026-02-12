@@ -1,16 +1,28 @@
+/* 1. 기본 폰트 설정 */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
 .font-serif {
-	font-family: 'Playfair+Display', serif;
+    /* 구글 폰트 로드 시에는 +를 쓰지만, CSS 속성에서는 공백으로 적습니다 */
+    font-family: 'Playfair Display', serif;
 }
 
+/* 2. 유틸리티 스타일 */
 .no-scrollbar::-webkit-scrollbar {
-	display: none;
+    display: none;
 }
 
-
-to {
-	transform: translateX(0);
+/* 3. 애니메이션 설정 (정돈된 버전) */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
 }
 
 .animate-slide-in {
-	animation: slideIn 0.3s ease-out forwards;
+    animation: slideIn 0.3s ease-out forwards;
 }
