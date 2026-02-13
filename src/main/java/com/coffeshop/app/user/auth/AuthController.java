@@ -8,9 +8,11 @@ import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
 import java.io.IOException;
+import java.util.UUID;
 
 import com.coffeshop.app.user.UserDTO;
 import com.coffeshop.app.user.UserService;
+import com.coffeshop.app.util.ConfigLoader;
 
 @WebServlet({"/login", "/logout"})
 public class AuthController extends HttpServlet {
@@ -28,6 +30,16 @@ public class AuthController extends HttpServlet {
 
 		switch (url) {
 		case "/login":
+			String clientId = ConfigLoader.getClientId();
+		    String redirectUri = "http://localhost:8080/naverLogin";
+		    String state = OAuthStateUtil.generateState(request);
+		    String naverAuthUrl = "https://nid.naver.com/oauth2.0/authorize?response_type=code"
+		                        + "&client_id=" + clientId
+		                        + "&redirect_uri=" + redirectUri
+		                        + "&state=" + state
+		    					+ "&auth_type=reauthenticate";
+		    
+		    request.setAttribute("naverUrl", naverAuthUrl);
 			request.getRequestDispatcher("/WEB-INF/views/common/login.jsp").forward(request, response);
 			break;
 		case "/logout":

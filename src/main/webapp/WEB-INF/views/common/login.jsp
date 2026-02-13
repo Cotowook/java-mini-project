@@ -14,7 +14,6 @@
 	href="${pageContext.request.contextPath}/resources/css/style.css">
 </head>
 <body class="bg-stone-50 flex flex-col min-h-screen">
-
 	<c:import url="/WEB-INF/template/header.jsp" />
 
 	<main class="flex-grow flex items-center justify-center px-4 py-12">
@@ -41,7 +40,7 @@
 						<div class="flex justify-between mb-2">
 							<label for="password"
 								class="block text-sm font-semibold text-stone-700">비밀번호</label>
-							<a href="#" class="text-xs text-amber-800 hover:underline">비밀번호를
+							<a href="${pageContext.request.contextPath}/auth/find-password-view" class="text-xs text-amber-800 hover:underline">비밀번호를
 								잊으셨나요?</a>
 						</div>
 						<input type="password" name="password" id="password" required
@@ -62,8 +61,7 @@
 
 				<div class="mt-8 pt-6 border-t border-stone-100 text-center">
 					<p class="text-stone-500 text-sm">
-						아직 회원이 아니신가요? <a
-							href="#"
+						아직 회원이 아니신가요? <a href="#"
 							class="text-amber-900 font-bold hover:underline ml-1">회원가입</a>
 					</p>
 				</div>
@@ -73,7 +71,7 @@
 						<div class="border-t border-stone-200 w-full"></div>
 						<span class="bg-white px-4 text-xs text-stone-400 absolute">또는</span>
 					</div>
-					<button onclick="location.href='#'"
+					<button onclick="location.href='${naverUrl}'"
 						class="w-full py-3 bg-[#03C75A] text-white rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-all">
 						<span class="text-lg">N</span> 네이버로 시작하기
 					</button>

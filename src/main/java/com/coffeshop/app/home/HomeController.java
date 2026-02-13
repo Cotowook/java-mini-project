@@ -1,4 +1,4 @@
-package com.coffeshop.app.product.home;
+package com.coffeshop.app.home;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;

@@ -8,6 +8,7 @@
 <title>Digital cafe</title>
 
 <script src="https://cdn.tailwindcss.com"></script>
+<script>const contextPath = "${pageContext.request.contextPath}"</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/resources/css/style.css">
 </head>
@@ -45,8 +46,13 @@
 		</section>
 		
 		<%@ include file="/WEB-INF/views/menu/menu.jsp"%>
+		
+		<div id="cart-container" class="fixed bottom-0 left-0 right-0 z-50 transform translate-y-full transition-transform duration-300">
+    </div>
 	</main>
 
 	<c:import url="/WEB-INF/template/footer.jsp" />
+	<script src="./resources/js/menu/menu.js"></script>
+	<script src="./resources/js/cart/cart.js"></script>
 </body>
 </html>

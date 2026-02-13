@@ -1,0 +1,6 @@
+naver.client.id=YOUR_CLIENT_ID_HERE
+naver.client.secret=YOUR_CLIENT_SECRET_HERE
+naver.redirect.uri=http://localhost:8080/naverLogin
+
+mail.user=YOUR_EMAIL
+mail.password=YOUR_PASS_KEY

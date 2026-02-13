@@ -18,12 +18,14 @@
                     AI 추천
                 </button>
 
-                <button onclick="toggleCart(true)" class="relative p-2 text-stone-600 hover:text-amber-900 transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px;">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-                    </svg>
-                    <span id="cart-badge" class="absolute -top-1 -right-1 bg-amber-600 text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full hidden">0</span>
-                </button>
+                <button onclick="getCartList()" class="relative p-2 text-stone-600 hover:text-amber-900 transition-colors">
+							    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px;">
+							        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+							    </svg>
+							    <span id="cart-badge" class="absolute -top-1 -right-1 bg-amber-600 text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full hidden">
+							        0
+							    </span>
+							</button>
 
                 <div class="flex items-center gap-2 ml-2 border-l pl-4 border-stone-200">
                     <c:choose>

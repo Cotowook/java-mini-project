@@ -1,6 +1,7 @@
 package com.coffeshop.app.user;
 
 import java.sql.Connection;
+import java.util.UUID;
 
 import com.coffeshop.app.util.DBUtil;
 
@@ -35,4 +36,26 @@ public class UserService {
 		}
 	}
 
+	public UserDTO loginWithNaver(String email, String name) {
+	    try (Connection conn = DBUtil.getConnection()) {
+	        UserDTO user = dao.getUserById(conn, email);
+
+	        if (user == null) {
+	            user = new UserDTO();
+	            user.setUser_id(email);
+	            user.setName(name);
+	            user.setPassword(UUID.randomUUID().toString()); 
+	            
+	            int result = dao.insert(conn, user); 
+	            if (result > 0) return user; 
+	        } else {
+	            return user; 
+	        }
+	    } catch (Exception e) {
+	        e.printStackTrace();
+	    }
+	    return null;
+	}
+	
+	
 }

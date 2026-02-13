@@ -53,3 +53,6 @@ Thumbs.db
 
 # DB 접속 정보
 **/DBUtil.java
+
+
+src/main/resources/config.properties
